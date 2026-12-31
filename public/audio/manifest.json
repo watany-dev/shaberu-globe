@@ -1,0 +1,1860 @@
+{
+  "voice": "mio",
+  "clips": {
+    "country-ABW": {
+      "countryId": "ABW",
+      "text": "あるば。ちゅうしんの まちは おらにえすたっど。",
+      "spoken": "あるば。中心の町は、おらにえすたっど。",
+      "file": "audio/country-ABW.mp3",
+      "fanfare": false
+    },
+    "country-AFG": {
+      "countryId": "AFG",
+      "text": "あふがにすたん。しゅとは かぶーる。",
+      "spoken": "あふがにすたん。首都は、かぶーる。",
+      "file": "audio/country-AFG.mp3",
+      "fanfare": false
+    },
+    "country-AGO": {
+      "countryId": "AGO",
+      "text": "あんごら。しゅとは るあんだ。",
+      "spoken": "あんごら。首都は、るあんだ。",
+      "file": "audio/country-AGO.mp3",
+      "fanfare": false
+    },
+    "country-AIA": {
+      "countryId": "AIA",
+      "text": "あんぎら。ちゅうしんの まちは ばれー。",
+      "spoken": "あんぎら。中心の町は、ばれー。",
+      "file": "audio/country-AIA.mp3",
+      "fanfare": false
+    },
+    "country-ALB": {
+      "countryId": "ALB",
+      "text": "あるばにあ。しゅとは てぃらな。",
+      "spoken": "あるばにあ。首都は、てぃらな。",
+      "file": "audio/country-ALB.mp3",
+      "fanfare": false
+    },
+    "country-ALD": {
+      "countryId": "ALD",
+      "text": "おーらんどしょとう。ちゅうしんの まちは まりえはむん。",
+      "spoken": "おーらんどしょとう。中心の町は、まりえはむん。",
+      "file": "audio/country-ALD.mp3",
+      "fanfare": false
+    },
+    "country-AND": {
+      "countryId": "AND",
+      "text": "あんどら。しゅとは あんどららべりゃ。",
+      "spoken": "あんどら。首都は、あんどららべりゃ。",
+      "file": "audio/country-AND.mp3",
+      "fanfare": false
+    },
+    "country-ARE": {
+      "countryId": "ARE",
+      "text": "あらぶしゅちょうこくれんぽう。しゅとは あぶだび。",
+      "spoken": "あらぶしゅちょうこくれんぽう。首都は、あぶだび。",
+      "file": "audio/country-ARE.mp3",
+      "fanfare": false
+    },
+    "country-ARG": {
+      "countryId": "ARG",
+      "text": "あるぜんちん。しゅとは ぶえのすあいれす。",
+      "spoken": "あるぜんちん。首都は、ぶえのすあいれす。",
+      "file": "audio/country-ARG.mp3",
+      "fanfare": false
+    },
+    "country-ARM": {
+      "countryId": "ARM",
+      "text": "あるめにあ。しゅとは えればん。",
+      "spoken": "あるめにあ。首都は、えればん。",
+      "file": "audio/country-ARM.mp3",
+      "fanfare": false
+    },
+    "country-ASM": {
+      "countryId": "ASM",
+      "text": "あめりかりょうさもあ。ちゅうしんの まちは ぱごぱご。",
+      "spoken": "あめりかりょうさもあ。中心の町は、ぱごぱご。",
+      "file": "audio/country-ASM.mp3",
+      "fanfare": false
+    },
+    "country-ATA": {
+      "countryId": "ATA",
+      "text": "なんきょくたいりく。",
+      "spoken": "なんきょくたいりく。",
+      "file": "audio/country-ATA.mp3",
+      "fanfare": false
+    },
+    "country-ATC": {
+      "countryId": "ATC",
+      "text": "あしゅもあ・かるてぃえしょとう。",
+      "spoken": "あしゅもあ・かるてぃえしょとう。",
+      "file": "audio/country-ATC.mp3",
+      "fanfare": false
+    },
+    "country-ATF": {
+      "countryId": "ATF",
+      "text": "ふらんすりょうなんぽう・なんきょくちいき。ちゅうしんの まちは ぽるとーふらんせ。",
+      "spoken": "ふらんすりょうなんぽう・なんきょくちいき。中心の町は、ぽるとーふらんせ。",
+      "file": "audio/country-ATF.mp3",
+      "fanfare": false
+    },
+    "country-ATG": {
+      "countryId": "ATG",
+      "text": "あんてぃぐあ・ばーぶーだ。しゅとは せんとじょんず。",
+      "spoken": "あんてぃぐあ・ばーぶーだ。首都は、せんとじょんず。",
+      "file": "audio/country-ATG.mp3",
+      "fanfare": false
+    },
+    "country-AUS": {
+      "countryId": "AUS",
+      "text": "おーすとらりあ。しゅとは きゃんべら。",
+      "spoken": "おーすとらりあ。首都は、きゃんべら。",
+      "file": "audio/country-AUS.mp3",
+      "fanfare": false
+    },
+    "country-AUT": {
+      "countryId": "AUT",
+      "text": "おーすとりあ。しゅとは うぃーん。",
+      "spoken": "おーすとりあ。首都は、うぃーん。",
+      "file": "audio/country-AUT.mp3",
+      "fanfare": false
+    },
+    "country-AZE": {
+      "countryId": "AZE",
+      "text": "あぜるばいじゃん。しゅとは ばくー。",
+      "spoken": "あぜるばいじゃん。首都は、ばくー。",
+      "file": "audio/country-AZE.mp3",
+      "fanfare": false
+    },
+    "country-BDI": {
+      "countryId": "BDI",
+      "text": "ぶるんじ。しゅとは ぎてが。",
+      "spoken": "ぶるんじ。首都は、ぎてが。",
+      "file": "audio/country-BDI.mp3",
+      "fanfare": false
+    },
+    "country-BEL": {
+      "countryId": "BEL",
+      "text": "べるぎー。しゅとは ぶりゅっせる。",
+      "spoken": "べるぎー。首都は、ぶりゅっせる。",
+      "file": "audio/country-BEL.mp3",
+      "fanfare": false
+    },
+    "country-BEN": {
+      "countryId": "BEN",
+      "text": "べなん。しゅとは ぽるとのぼ。",
+      "spoken": "べなん。首都は、ぽるとのぼ。",
+      "file": "audio/country-BEN.mp3",
+      "fanfare": false
+    },
+    "country-BFA": {
+      "countryId": "BFA",
+      "text": "ぶるきなふぁそ。しゅとは わがどぅぐー。",
+      "spoken": "ぶるきなふぁそ。首都は、わがどぅぐー。",
+      "file": "audio/country-BFA.mp3",
+      "fanfare": false
+    },
+    "country-BGD": {
+      "countryId": "BGD",
+      "text": "ばんぐらでしゅ。しゅとは だっか。",
+      "spoken": "ばんぐらでしゅ。首都は、だっか。",
+      "file": "audio/country-BGD.mp3",
+      "fanfare": false
+    },
+    "country-BGR": {
+      "countryId": "BGR",
+      "text": "ぶるがりあ。しゅとは そふぃあ。",
+      "spoken": "ぶるがりあ。首都は、そふぃあ。",
+      "file": "audio/country-BGR.mp3",
+      "fanfare": false
+    },
+    "country-BHR": {
+      "countryId": "BHR",
+      "text": "ばーれーん。しゅとは まなーま。",
+      "spoken": "ばーれーん。首都は、まなーま。",
+      "file": "audio/country-BHR.mp3",
+      "fanfare": false
+    },
+    "country-BHS": {
+      "countryId": "BHS",
+      "text": "ばはま。しゅとは なっそう。",
+      "spoken": "ばはま。首都は、なっそう。",
+      "file": "audio/country-BHS.mp3",
+      "fanfare": false
+    },
+    "country-BIH": {
+      "countryId": "BIH",
+      "text": "ぼすにあ・へるつぇごびな。しゅとは さらえぼ。",
+      "spoken": "ぼすにあ・へるつぇごびな。首都は、さらえぼ。",
+      "file": "audio/country-BIH.mp3",
+      "fanfare": false
+    },
+    "country-BLM": {
+      "countryId": "BLM",
+      "text": "さん・ばるてるみー。ちゅうしんの まちは ぐすたびあ。",
+      "spoken": "さん・ばるてるみー。中心の町は、ぐすたびあ。",
+      "file": "audio/country-BLM.mp3",
+      "fanfare": false
+    },
+    "country-BLR": {
+      "countryId": "BLR",
+      "text": "べらるーし。しゅとは みんすく。",
+      "spoken": "べらるーし。首都は、みんすく。",
+      "file": "audio/country-BLR.mp3",
+      "fanfare": false
+    },
+    "country-BLZ": {
+      "countryId": "BLZ",
+      "text": "べりーず。しゅとは べるもぱん。",
+      "spoken": "べりーず。首都は、べるもぱん。",
+      "file": "audio/country-BLZ.mp3",
+      "fanfare": false
+    },
+    "country-BMU": {
+      "countryId": "BMU",
+      "text": "ばみゅーだ。ちゅうしんの まちは はみるとん。",
+      "spoken": "ばみゅーだ。中心の町は、はみるとん。",
+      "file": "audio/country-BMU.mp3",
+      "fanfare": false
+    },
+    "country-BOL": {
+      "countryId": "BOL",
+      "text": "ぼりびあ。しゅとは すくれ。",
+      "spoken": "ぼりびあ。首都は、すくれ。",
+      "file": "audio/country-BOL.mp3",
+      "fanfare": false
+    },
+    "country-BRA": {
+      "countryId": "BRA",
+      "text": "ぶらじる。しゅとは ぶらじりあ。",
+      "spoken": "ぶらじる。首都は、ぶらじりあ。",
+      "file": "audio/country-BRA.mp3",
+      "fanfare": false
+    },
+    "country-BRB": {
+      "countryId": "BRB",
+      "text": "ばるばどす。しゅとは ぶりっじたうん。",
+      "spoken": "ばるばどす。首都は、ぶりっじたうん。",
+      "file": "audio/country-BRB.mp3",
+      "fanfare": false
+    },
+    "country-BRN": {
+      "countryId": "BRN",
+      "text": "ぶるねい。しゅとは ばんだるすりぶがわん。",
+      "spoken": "ぶるねい。首都は、ばんだるすりぶがわん。",
+      "file": "audio/country-BRN.mp3",
+      "fanfare": false
+    },
+    "country-BTN": {
+      "countryId": "BTN",
+      "text": "ぶーたん。しゅとは てぃんぷー。",
+      "spoken": "ぶーたん。首都は、てぃんぷー。",
+      "file": "audio/country-BTN.mp3",
+      "fanfare": false
+    },
+    "country-BWA": {
+      "countryId": "BWA",
+      "text": "ぼつわな。しゅとは はぼろーね。",
+      "spoken": "ぼつわな。首都は、はぼろーね。",
+      "file": "audio/country-BWA.mp3",
+      "fanfare": false
+    },
+    "country-CAF": {
+      "countryId": "CAF",
+      "text": "ちゅうおうあふりか。しゅとは ばんぎ。",
+      "spoken": "ちゅうおうあふりか。首都は、ばんぎ。",
+      "file": "audio/country-CAF.mp3",
+      "fanfare": false
+    },
+    "country-CAN": {
+      "countryId": "CAN",
+      "text": "かなだ。しゅとは おたわ。",
+      "spoken": "かなだ。首都は、おたわ。",
+      "file": "audio/country-CAN.mp3",
+      "fanfare": false
+    },
+    "country-CHE": {
+      "countryId": "CHE",
+      "text": "すいす。しゅとは べるん。",
+      "spoken": "すいす。首都は、べるん。",
+      "file": "audio/country-CHE.mp3",
+      "fanfare": false
+    },
+    "country-CHL": {
+      "countryId": "CHL",
+      "text": "ちり。しゅとは さんてぃあご。",
+      "spoken": "ちり。首都は、さんてぃあご。",
+      "file": "audio/country-CHL.mp3",
+      "fanfare": false
+    },
+    "country-CHN": {
+      "countryId": "CHN",
+      "text": "ちゅうごく。しゅとは ぺきん。",
+      "spoken": "ちゅうごく。首都は、ぺきん。",
+      "file": "audio/country-CHN.mp3",
+      "fanfare": false
+    },
+    "country-CIV": {
+      "countryId": "CIV",
+      "text": "こーとじぼわーる。しゅとは やむすくろ。",
+      "spoken": "こーとじぼわーる。首都は、やむすくろ。",
+      "file": "audio/country-CIV.mp3",
+      "fanfare": false
+    },
+    "country-CMR": {
+      "countryId": "CMR",
+      "text": "かめるーん。しゅとは やうんで。",
+      "spoken": "かめるーん。首都は、やうんで。",
+      "file": "audio/country-CMR.mp3",
+      "fanfare": false
+    },
+    "country-COD": {
+      "countryId": "COD",
+      "text": "こんごみんしゅきょうわこく。しゅとは きんしゃさ。",
+      "spoken": "こんごみんしゅきょうわこく。首都は、きんしゃさ。",
+      "file": "audio/country-COD.mp3",
+      "fanfare": false
+    },
+    "country-COG": {
+      "countryId": "COG",
+      "text": "こんごきょうわこく。しゅとは ぶらざびる。",
+      "spoken": "こんごきょうわこく。首都は、ぶらざびる。",
+      "file": "audio/country-COG.mp3",
+      "fanfare": false
+    },
+    "country-COK": {
+      "countryId": "COK",
+      "text": "くっくしょとう。ちゅうしんの まちは あばるあ。",
+      "spoken": "くっくしょとう。中心の町は、あばるあ。",
+      "file": "audio/country-COK.mp3",
+      "fanfare": false
+    },
+    "country-COL": {
+      "countryId": "COL",
+      "text": "ころんびあ。しゅとは ぼごた。",
+      "spoken": "ころんびあ。首都は、ぼごた。",
+      "file": "audio/country-COL.mp3",
+      "fanfare": false
+    },
+    "country-COM": {
+      "countryId": "COM",
+      "text": "こもろ。しゅとは もろに。",
+      "spoken": "こもろ。首都は、もろに。",
+      "file": "audio/country-COM.mp3",
+      "fanfare": false
+    },
+    "country-CPV": {
+      "countryId": "CPV",
+      "text": "かーぼべるで。しゅとは ぷらいあ。",
+      "spoken": "かーぼべるで。首都は、ぷらいあ。",
+      "file": "audio/country-CPV.mp3",
+      "fanfare": false
+    },
+    "country-CRI": {
+      "countryId": "CRI",
+      "text": "こすたりか。しゅとは さんほせ。",
+      "spoken": "こすたりか。首都は、さんほせ。",
+      "file": "audio/country-CRI.mp3",
+      "fanfare": false
+    },
+    "country-CUB": {
+      "countryId": "CUB",
+      "text": "きゅーば。しゅとは はばな。",
+      "spoken": "きゅーば。首都は、はばな。",
+      "file": "audio/country-CUB.mp3",
+      "fanfare": false
+    },
+    "country-CUW": {
+      "countryId": "CUW",
+      "text": "きゅらそー。ちゅうしんの まちは うぃれむすたっと。",
+      "spoken": "きゅらそー。中心の町は、うぃれむすたっと。",
+      "file": "audio/country-CUW.mp3",
+      "fanfare": false
+    },
+    "country-CYM": {
+      "countryId": "CYM",
+      "text": "けいまんしょとう。ちゅうしんの まちは じょーじたうん。",
+      "spoken": "けいまんしょとう。中心の町は、じょーじたうん。",
+      "file": "audio/country-CYM.mp3",
+      "fanfare": false
+    },
+    "country-CYN": {
+      "countryId": "CYN",
+      "text": "きたきぷろす。しゅとは にこしあ。",
+      "spoken": "きたきぷろす。首都は、にこしあ。",
+      "file": "audio/country-CYN.mp3",
+      "fanfare": false
+    },
+    "country-CYP": {
+      "countryId": "CYP",
+      "text": "きぷろす。しゅとは にこしあ。",
+      "spoken": "きぷろす。首都は、にこしあ。",
+      "file": "audio/country-CYP.mp3",
+      "fanfare": false
+    },
+    "country-CZE": {
+      "countryId": "CZE",
+      "text": "ちぇこ。しゅとは ぷらは。",
+      "spoken": "ちぇこ。首都は、ぷらは。",
+      "file": "audio/country-CZE.mp3",
+      "fanfare": false
+    },
+    "country-DEU": {
+      "countryId": "DEU",
+      "text": "どいつ。しゅとは べるりん。",
+      "spoken": "どいつ。首都は、べるりん。",
+      "file": "audio/country-DEU.mp3",
+      "fanfare": false
+    },
+    "country-DJI": {
+      "countryId": "DJI",
+      "text": "じぶち。しゅとは じぶち。",
+      "spoken": "じぶち。首都は、じぶち。",
+      "file": "audio/country-DJI.mp3",
+      "fanfare": false
+    },
+    "country-DMA": {
+      "countryId": "DMA",
+      "text": "どみにかこく。しゅとは ろぞー。",
+      "spoken": "どみにかこく。首都は、ろぞー。",
+      "file": "audio/country-DMA.mp3",
+      "fanfare": false
+    },
+    "country-DNK": {
+      "countryId": "DNK",
+      "text": "でんまーく。しゅとは こぺんはーげん。",
+      "spoken": "でんまーく。首都は、こぺんはーげん。",
+      "file": "audio/country-DNK.mp3",
+      "fanfare": false
+    },
+    "country-DOM": {
+      "countryId": "DOM",
+      "text": "どみにかきょうわこく。しゅとは さんとどみんご。",
+      "spoken": "どみにかきょうわこく。首都は、さんとどみんご。",
+      "file": "audio/country-DOM.mp3",
+      "fanfare": false
+    },
+    "country-DZA": {
+      "countryId": "DZA",
+      "text": "あるじぇりあ。しゅとは あるじぇ。",
+      "spoken": "あるじぇりあ。首都は、あるじぇ。",
+      "file": "audio/country-DZA.mp3",
+      "fanfare": false
+    },
+    "country-ECU": {
+      "countryId": "ECU",
+      "text": "えくあどる。しゅとは きと。",
+      "spoken": "えくあどる。首都は、きと。",
+      "file": "audio/country-ECU.mp3",
+      "fanfare": false
+    },
+    "country-EGY": {
+      "countryId": "EGY",
+      "text": "えじぷと。しゅとは かいろ。",
+      "spoken": "えじぷと。首都は、かいろ。",
+      "file": "audio/country-EGY.mp3",
+      "fanfare": false
+    },
+    "country-ERI": {
+      "countryId": "ERI",
+      "text": "えりとりあ。しゅとは あすまら。",
+      "spoken": "えりとりあ。首都は、あすまら。",
+      "file": "audio/country-ERI.mp3",
+      "fanfare": false
+    },
+    "country-ESP": {
+      "countryId": "ESP",
+      "text": "すぺいん。しゅとは まどりーど。",
+      "spoken": "すぺいん。首都は、まどりーど。",
+      "file": "audio/country-ESP.mp3",
+      "fanfare": false
+    },
+    "country-EST": {
+      "countryId": "EST",
+      "text": "えすとにあ。しゅとは たりん。",
+      "spoken": "えすとにあ。首都は、たりん。",
+      "file": "audio/country-EST.mp3",
+      "fanfare": false
+    },
+    "country-ETH": {
+      "countryId": "ETH",
+      "text": "えちおぴあ。しゅとは あでぃすあべば。",
+      "spoken": "えちおぴあ。首都は、あでぃすあべば。",
+      "file": "audio/country-ETH.mp3",
+      "fanfare": false
+    },
+    "country-FIN": {
+      "countryId": "FIN",
+      "text": "ふぃんらんど。しゅとは へるしんき。",
+      "spoken": "ふぃんらんど。首都は、へるしんき。",
+      "file": "audio/country-FIN.mp3",
+      "fanfare": false
+    },
+    "country-FJI": {
+      "countryId": "FJI",
+      "text": "ふぃじー。しゅとは すば。",
+      "spoken": "ふぃじー。首都は、すば。",
+      "file": "audio/country-FJI.mp3",
+      "fanfare": false
+    },
+    "country-FLK": {
+      "countryId": "FLK",
+      "text": "ふぉーくらんどしょとう。ちゅうしんの まちは すたんりー。",
+      "spoken": "ふぉーくらんどしょとう。中心の町は、すたんりー。",
+      "file": "audio/country-FLK.mp3",
+      "fanfare": false
+    },
+    "country-FRA": {
+      "countryId": "FRA",
+      "text": "ふらんす。しゅとは ぱり。",
+      "spoken": "ふらんす。首都は、ぱり。",
+      "file": "audio/country-FRA.mp3",
+      "fanfare": false
+    },
+    "country-FRO": {
+      "countryId": "FRO",
+      "text": "ふぇろーしょとう。ちゅうしんの まちは とーるすはうん。",
+      "spoken": "ふぇろーしょとう。中心の町は、とーるすはうん。",
+      "file": "audio/country-FRO.mp3",
+      "fanfare": false
+    },
+    "country-FSM": {
+      "countryId": "FSM",
+      "text": "みくろねしあれんぽう。しゅとは ぱりきーる。",
+      "spoken": "みくろねしあれんぽう。首都は、ぱりきーる。",
+      "file": "audio/country-FSM.mp3",
+      "fanfare": false
+    },
+    "country-GAB": {
+      "countryId": "GAB",
+      "text": "がぼん。しゅとは りーぶるびる。",
+      "spoken": "がぼん。首都は、りーぶるびる。",
+      "file": "audio/country-GAB.mp3",
+      "fanfare": false
+    },
+    "country-GBR": {
+      "countryId": "GBR",
+      "text": "いぎりす。しゅとは ろんどん。",
+      "spoken": "いぎりす。首都は、ろんどん。",
+      "file": "audio/country-GBR.mp3",
+      "fanfare": false
+    },
+    "country-GEO": {
+      "countryId": "GEO",
+      "text": "じょーじあ。しゅとは とびりし。",
+      "spoken": "じょーじあ。首都は、とびりし。",
+      "file": "audio/country-GEO.mp3",
+      "fanfare": false
+    },
+    "country-GGY": {
+      "countryId": "GGY",
+      "text": "がーんじー。ちゅうしんの まちは せんとぴーたーぽーと。",
+      "spoken": "がーんじー。中心の町は、せんとぴーたーぽーと。",
+      "file": "audio/country-GGY.mp3",
+      "fanfare": false
+    },
+    "country-GHA": {
+      "countryId": "GHA",
+      "text": "がーな。しゅとは あくら。",
+      "spoken": "がーな。首都は、あくら。",
+      "file": "audio/country-GHA.mp3",
+      "fanfare": false
+    },
+    "country-GIN": {
+      "countryId": "GIN",
+      "text": "ぎにあ。しゅとは こなくり。",
+      "spoken": "ぎにあ。首都は、こなくり。",
+      "file": "audio/country-GIN.mp3",
+      "fanfare": false
+    },
+    "country-GMB": {
+      "countryId": "GMB",
+      "text": "がんびあ。しゅとは ばんじゅーる。",
+      "spoken": "がんびあ。首都は、ばんじゅーる。",
+      "file": "audio/country-GMB.mp3",
+      "fanfare": false
+    },
+    "country-GNB": {
+      "countryId": "GNB",
+      "text": "ぎにあびさう。しゅとは びさう。",
+      "spoken": "ぎにあびさう。首都は、びさう。",
+      "file": "audio/country-GNB.mp3",
+      "fanfare": false
+    },
+    "country-GNQ": {
+      "countryId": "GNQ",
+      "text": "せきどうぎにあ。しゅとは しうだでらぱす。",
+      "spoken": "せきどうぎにあ。首都は、しうだでらぱす。",
+      "file": "audio/country-GNQ.mp3",
+      "fanfare": false
+    },
+    "country-GRC": {
+      "countryId": "GRC",
+      "text": "ぎりしゃ。しゅとは あてね。",
+      "spoken": "ぎりしゃ。首都は、あてね。",
+      "file": "audio/country-GRC.mp3",
+      "fanfare": false
+    },
+    "country-GRD": {
+      "countryId": "GRD",
+      "text": "ぐれなだ。しゅとは せんとじょーじず。",
+      "spoken": "ぐれなだ。首都は、せんとじょーじず。",
+      "file": "audio/country-GRD.mp3",
+      "fanfare": false
+    },
+    "country-GRL": {
+      "countryId": "GRL",
+      "text": "ぐりーんらんど。ちゅうしんの まちは ぬーく。",
+      "spoken": "ぐりーんらんど。中心の町は、ぬーく。",
+      "file": "audio/country-GRL.mp3",
+      "fanfare": false
+    },
+    "country-GTM": {
+      "countryId": "GTM",
+      "text": "ぐあてまら。しゅとは ぐあてまらしてぃ。",
+      "spoken": "ぐあてまら。首都は、ぐあてまらしてぃ。",
+      "file": "audio/country-GTM.mp3",
+      "fanfare": false
+    },
+    "country-GUM": {
+      "countryId": "GUM",
+      "text": "ぐあむ。ちゅうしんの まちは はがにあ。",
+      "spoken": "ぐあむ。中心の町は、はがにあ。",
+      "file": "audio/country-GUM.mp3",
+      "fanfare": false
+    },
+    "country-GUY": {
+      "countryId": "GUY",
+      "text": "がいあな。しゅとは じょーじたうん。",
+      "spoken": "がいあな。首都は、じょーじたうん。",
+      "file": "audio/country-GUY.mp3",
+      "fanfare": false
+    },
+    "country-HKG": {
+      "countryId": "HKG",
+      "text": "ほんこん。",
+      "spoken": "ほんこん。",
+      "file": "audio/country-HKG.mp3",
+      "fanfare": false
+    },
+    "country-HMD": {
+      "countryId": "HMD",
+      "text": "はーどとうとまくどなるどしょとう。",
+      "spoken": "はーどとうとまくどなるどしょとう。",
+      "file": "audio/country-HMD.mp3",
+      "fanfare": false
+    },
+    "country-HND": {
+      "countryId": "HND",
+      "text": "ほんじゅらす。しゅとは てぐしがるぱ。",
+      "spoken": "ほんじゅらす。首都は、てぐしがるぱ。",
+      "file": "audio/country-HND.mp3",
+      "fanfare": false
+    },
+    "country-HRV": {
+      "countryId": "HRV",
+      "text": "くろあちあ。しゅとは ざぐれぶ。",
+      "spoken": "くろあちあ。首都は、ざぐれぶ。",
+      "file": "audio/country-HRV.mp3",
+      "fanfare": false
+    },
+    "country-HTI": {
+      "countryId": "HTI",
+      "text": "はいち。しゅとは ぽるとーぷらんす。",
+      "spoken": "はいち。首都は、ぽるとーぷらんす。",
+      "file": "audio/country-HTI.mp3",
+      "fanfare": false
+    },
+    "country-HUN": {
+      "countryId": "HUN",
+      "text": "はんがりー。しゅとは ぶだぺすと。",
+      "spoken": "はんがりー。首都は、ぶだぺすと。",
+      "file": "audio/country-HUN.mp3",
+      "fanfare": false
+    },
+    "country-IDN": {
+      "countryId": "IDN",
+      "text": "いんどねしあ。しゅとは じゃかるた。",
+      "spoken": "いんどねしあ。首都は、じゃかるた。",
+      "file": "audio/country-IDN.mp3",
+      "fanfare": false
+    },
+    "country-IMN": {
+      "countryId": "IMN",
+      "text": "まんとう。ちゅうしんの まちは だぐらす。",
+      "spoken": "まんとう。中心の町は、だぐらす。",
+      "file": "audio/country-IMN.mp3",
+      "fanfare": false
+    },
+    "country-IND": {
+      "countryId": "IND",
+      "text": "いんど。しゅとは にゅーでりー。",
+      "spoken": "いんど。首都は、にゅーでりー。",
+      "file": "audio/country-IND.mp3",
+      "fanfare": false
+    },
+    "country-IOA": {
+      "countryId": "IOA",
+      "text": "おーすとらりありょういんどようちいき。",
+      "spoken": "おーすとらりありょういんどようちいき。",
+      "file": "audio/country-IOA.mp3",
+      "fanfare": false
+    },
+    "country-IOT": {
+      "countryId": "IOT",
+      "text": "いぎりすりょういんどようちいき。ちゅうしんの まちは でぃえごがるしあ。",
+      "spoken": "いぎりすりょういんどようちいき。中心の町は、でぃえごがるしあ。",
+      "file": "audio/country-IOT.mp3",
+      "fanfare": false
+    },
+    "country-IRL": {
+      "countryId": "IRL",
+      "text": "あいるらんど。しゅとは だぶりん。",
+      "spoken": "あいるらんど。首都は、だぶりん。",
+      "file": "audio/country-IRL.mp3",
+      "fanfare": false
+    },
+    "country-IRN": {
+      "countryId": "IRN",
+      "text": "いらん。しゅとは てへらん。",
+      "spoken": "いらん。首都は、てへらん。",
+      "file": "audio/country-IRN.mp3",
+      "fanfare": false
+    },
+    "country-IRQ": {
+      "countryId": "IRQ",
+      "text": "いらく。しゅとは ばぐだっど。",
+      "spoken": "いらく。首都は、ばぐだっど。",
+      "file": "audio/country-IRQ.mp3",
+      "fanfare": false
+    },
+    "country-ISL": {
+      "countryId": "ISL",
+      "text": "あいすらんど。しゅとは れいきゃびく。",
+      "spoken": "あいすらんど。首都は、れいきゃびく。",
+      "file": "audio/country-ISL.mp3",
+      "fanfare": false
+    },
+    "country-ISR": {
+      "countryId": "ISR",
+      "text": "いすらえる。しゅとは えるされむ。",
+      "spoken": "いすらえる。首都は、えるされむ。",
+      "file": "audio/country-ISR.mp3",
+      "fanfare": false
+    },
+    "country-ITA": {
+      "countryId": "ITA",
+      "text": "いたりあ。しゅとは ろーま。",
+      "spoken": "いたりあ。首都は、ろーま。",
+      "file": "audio/country-ITA.mp3",
+      "fanfare": false
+    },
+    "country-JAM": {
+      "countryId": "JAM",
+      "text": "じゃまいか。しゅとは きんぐすとん。",
+      "spoken": "じゃまいか。首都は、きんぐすとん。",
+      "file": "audio/country-JAM.mp3",
+      "fanfare": false
+    },
+    "country-JEY": {
+      "countryId": "JEY",
+      "text": "じゃーじー。ちゅうしんの まちは せんとへりあ。",
+      "spoken": "じゃーじー。中心の町は、せんとへりあ。",
+      "file": "audio/country-JEY.mp3",
+      "fanfare": false
+    },
+    "country-JOR": {
+      "countryId": "JOR",
+      "text": "よるだん。しゅとは あんまん。",
+      "spoken": "よるだん。首都は、あんまん。",
+      "file": "audio/country-JOR.mp3",
+      "fanfare": false
+    },
+    "country-JPN": {
+      "countryId": "JPN",
+      "text": "にほん。しゅとは とうきょう。",
+      "spoken": "にほん。首都は、とうきょう。",
+      "file": "audio/country-JPN.mp3",
+      "fanfare": false
+    },
+    "country-KAS": {
+      "countryId": "KAS",
+      "text": "しあちぇんひょうが。",
+      "spoken": "しあちぇんひょうが。",
+      "file": "audio/country-KAS.mp3",
+      "fanfare": false
+    },
+    "country-KAZ": {
+      "countryId": "KAZ",
+      "text": "かざふすたん。しゅとは あすたな。",
+      "spoken": "かざふすたん。首都は、あすたな。",
+      "file": "audio/country-KAZ.mp3",
+      "fanfare": false
+    },
+    "country-KEN": {
+      "countryId": "KEN",
+      "text": "けにあ。しゅとは ないろび。",
+      "spoken": "けにあ。首都は、ないろび。",
+      "file": "audio/country-KEN.mp3",
+      "fanfare": false
+    },
+    "country-KGZ": {
+      "countryId": "KGZ",
+      "text": "きるぎす。しゅとは びしゅけく。",
+      "spoken": "きるぎす。首都は、びしゅけく。",
+      "file": "audio/country-KGZ.mp3",
+      "fanfare": false
+    },
+    "country-KHM": {
+      "countryId": "KHM",
+      "text": "かんぼじあ。しゅとは ぷのんぺん。",
+      "spoken": "かんぼじあ。首都は、ぷのんぺん。",
+      "file": "audio/country-KHM.mp3",
+      "fanfare": false
+    },
+    "country-KIR": {
+      "countryId": "KIR",
+      "text": "きりばす。しゅとは みなみたらわ。",
+      "spoken": "きりばす。首都は、みなみたらわ。",
+      "file": "audio/country-KIR.mp3",
+      "fanfare": false
+    },
+    "country-KNA": {
+      "countryId": "KNA",
+      "text": "せんとくりすとふぁー・ねいびす。しゅとは ばせてーる。",
+      "spoken": "せんとくりすとふぁー・ねいびす。首都は、ばせてーる。",
+      "file": "audio/country-KNA.mp3",
+      "fanfare": false
+    },
+    "country-KOR": {
+      "countryId": "KOR",
+      "text": "かんこく。しゅとは そうる。",
+      "spoken": "かんこく。首都は、そうる。",
+      "file": "audio/country-KOR.mp3",
+      "fanfare": false
+    },
+    "country-KOS": {
+      "countryId": "KOS",
+      "text": "こそぼ。しゅとは ぷりしゅてぃな。",
+      "spoken": "こそぼ。首都は、ぷりしゅてぃな。",
+      "file": "audio/country-KOS.mp3",
+      "fanfare": false
+    },
+    "country-KWT": {
+      "countryId": "KWT",
+      "text": "くうぇーと。しゅとは くうぇーとしてぃ。",
+      "spoken": "くうぇーと。首都は、くうぇーとしてぃ。",
+      "file": "audio/country-KWT.mp3",
+      "fanfare": false
+    },
+    "country-LAO": {
+      "countryId": "LAO",
+      "text": "らおす。しゅとは びえんちゃん。",
+      "spoken": "らおす。首都は、びえんちゃん。",
+      "file": "audio/country-LAO.mp3",
+      "fanfare": false
+    },
+    "country-LBN": {
+      "countryId": "LBN",
+      "text": "ればのん。しゅとは べいるーと。",
+      "spoken": "ればのん。首都は、べいるーと。",
+      "file": "audio/country-LBN.mp3",
+      "fanfare": false
+    },
+    "country-LBR": {
+      "countryId": "LBR",
+      "text": "りべりあ。しゅとは もんろびあ。",
+      "spoken": "りべりあ。首都は、もんろびあ。",
+      "file": "audio/country-LBR.mp3",
+      "fanfare": false
+    },
+    "country-LBY": {
+      "countryId": "LBY",
+      "text": "りびあ。しゅとは とりぽり。",
+      "spoken": "りびあ。首都は、とりぽり。",
+      "file": "audio/country-LBY.mp3",
+      "fanfare": false
+    },
+    "country-LCA": {
+      "countryId": "LCA",
+      "text": "せんとるしあ。しゅとは かすとりーず。",
+      "spoken": "せんとるしあ。首都は、かすとりーず。",
+      "file": "audio/country-LCA.mp3",
+      "fanfare": false
+    },
+    "country-LIE": {
+      "countryId": "LIE",
+      "text": "りひてんしゅたいん。しゅとは ふぁどぅーつ。",
+      "spoken": "りひてんしゅたいん。首都は、ファドゥーツ。",
+      "file": "audio/country-LIE.mp3",
+      "fanfare": false
+    },
+    "country-LKA": {
+      "countryId": "LKA",
+      "text": "すりらんか。しゅとは すりじゃやわるだなぷらこって。",
+      "spoken": "すりらんか。首都は、すりじゃやわるだなぷらこって。",
+      "file": "audio/country-LKA.mp3",
+      "fanfare": false
+    },
+    "country-LSO": {
+      "countryId": "LSO",
+      "text": "れそと。しゅとは ませる。",
+      "spoken": "れそと。首都は、ませる。",
+      "file": "audio/country-LSO.mp3",
+      "fanfare": false
+    },
+    "country-LTU": {
+      "countryId": "LTU",
+      "text": "りとあにあ。しゅとは びりにゅす。",
+      "spoken": "りとあにあ。首都は、びりにゅす。",
+      "file": "audio/country-LTU.mp3",
+      "fanfare": false
+    },
+    "country-LUX": {
+      "countryId": "LUX",
+      "text": "るくせんぶるく。しゅとは るくせんぶるく。",
+      "spoken": "るくせんぶるく。首都は、るくせんぶるく。",
+      "file": "audio/country-LUX.mp3",
+      "fanfare": false
+    },
+    "country-LVA": {
+      "countryId": "LVA",
+      "text": "らとびあ。しゅとは りが。",
+      "spoken": "らとびあ。首都は、りが。",
+      "file": "audio/country-LVA.mp3",
+      "fanfare": false
+    },
+    "country-MAC": {
+      "countryId": "MAC",
+      "text": "まかお。",
+      "spoken": "まかお。",
+      "file": "audio/country-MAC.mp3",
+      "fanfare": false
+    },
+    "country-MAF": {
+      "countryId": "MAF",
+      "text": "さん・まるたん。ちゅうしんの まちは まりご。",
+      "spoken": "さん・まるたん。中心の町は、まりご。",
+      "file": "audio/country-MAF.mp3",
+      "fanfare": false
+    },
+    "country-MAR": {
+      "countryId": "MAR",
+      "text": "もろっこ。しゅとは らばと。",
+      "spoken": "もろっこ。首都は、らばと。",
+      "file": "audio/country-MAR.mp3",
+      "fanfare": false
+    },
+    "country-MCO": {
+      "countryId": "MCO",
+      "text": "もなこ。しゅとは もなこ。",
+      "spoken": "もなこ。首都は、もなこ。",
+      "file": "audio/country-MCO.mp3",
+      "fanfare": false
+    },
+    "country-MDA": {
+      "countryId": "MDA",
+      "text": "もるどば。しゅとは きしなう。",
+      "spoken": "もるどば。首都は、きしなう。",
+      "file": "audio/country-MDA.mp3",
+      "fanfare": false
+    },
+    "country-MDG": {
+      "countryId": "MDG",
+      "text": "まだがすかる。しゅとは あんたななりぼ。",
+      "spoken": "まだがすかる。首都は、あんたななりぼ。",
+      "file": "audio/country-MDG.mp3",
+      "fanfare": false
+    },
+    "country-MDV": {
+      "countryId": "MDV",
+      "text": "もるでぃぶ。しゅとは まれ。",
+      "spoken": "もるでぃぶ。首都は、まれ。",
+      "file": "audio/country-MDV.mp3",
+      "fanfare": false
+    },
+    "country-MEX": {
+      "countryId": "MEX",
+      "text": "めきしこ。しゅとは めきしこしてぃ。",
+      "spoken": "めきしこ。首都は、メキシコシティ。",
+      "file": "audio/country-MEX.mp3",
+      "fanfare": false
+    },
+    "country-MHL": {
+      "countryId": "MHL",
+      "text": "まーしゃるしょとう。しゅとは まじゅろ。",
+      "spoken": "まーしゃるしょとう。首都は、まじゅろ。",
+      "file": "audio/country-MHL.mp3",
+      "fanfare": false
+    },
+    "country-MKD": {
+      "countryId": "MKD",
+      "text": "きたまけどにあ。しゅとは すこぴえ。",
+      "spoken": "きたまけどにあ。首都は、すこぴえ。",
+      "file": "audio/country-MKD.mp3",
+      "fanfare": false
+    },
+    "country-MLI": {
+      "countryId": "MLI",
+      "text": "まり。しゅとは ばまこ。",
+      "spoken": "まり。首都は、ばまこ。",
+      "file": "audio/country-MLI.mp3",
+      "fanfare": false
+    },
+    "country-MLT": {
+      "countryId": "MLT",
+      "text": "まるた。しゅとは ばれった。",
+      "spoken": "まるた。首都は、ばれった。",
+      "file": "audio/country-MLT.mp3",
+      "fanfare": false
+    },
+    "country-MMR": {
+      "countryId": "MMR",
+      "text": "みゃんまー。しゅとは ねぴどー。",
+      "spoken": "みゃんまー。首都は、ねぴどー。",
+      "file": "audio/country-MMR.mp3",
+      "fanfare": false
+    },
+    "country-MNE": {
+      "countryId": "MNE",
+      "text": "もんてねぐろ。しゅとは ぽどごりつぁ。",
+      "spoken": "もんてねぐろ。首都は、ぽどごりつぁ。",
+      "file": "audio/country-MNE.mp3",
+      "fanfare": false
+    },
+    "country-MNG": {
+      "countryId": "MNG",
+      "text": "もんごる。しゅとは うらんばーとる。",
+      "spoken": "もんごる。首都は、うらんばーとる。",
+      "file": "audio/country-MNG.mp3",
+      "fanfare": false
+    },
+    "country-MNP": {
+      "countryId": "MNP",
+      "text": "きたまりあなしょとう。ちゅうしんの まちは さいぱん。",
+      "spoken": "きたまりあなしょとう。中心の町は、さいぱん。",
+      "file": "audio/country-MNP.mp3",
+      "fanfare": false
+    },
+    "country-MOZ": {
+      "countryId": "MOZ",
+      "text": "もざんびーく。しゅとは まぷと。",
+      "spoken": "もざんびーく。首都は、まぷと。",
+      "file": "audio/country-MOZ.mp3",
+      "fanfare": false
+    },
+    "country-MRT": {
+      "countryId": "MRT",
+      "text": "もーりたにあ。しゅとは ぬあくしょっと。",
+      "spoken": "もーりたにあ。首都は、ぬあくしょっと。",
+      "file": "audio/country-MRT.mp3",
+      "fanfare": false
+    },
+    "country-MSR": {
+      "countryId": "MSR",
+      "text": "もんとせらと。ちゅうしんの まちは ぶれいず。",
+      "spoken": "もんとせらと。中心の町は、ぶれいず。",
+      "file": "audio/country-MSR.mp3",
+      "fanfare": false
+    },
+    "country-MUS": {
+      "countryId": "MUS",
+      "text": "もーりしゃす。しゅとは ぽーとるい。",
+      "spoken": "もーりしゃす。首都は、ぽーとるい。",
+      "file": "audio/country-MUS.mp3",
+      "fanfare": false
+    },
+    "country-MWI": {
+      "countryId": "MWI",
+      "text": "まらうい。しゅとは りろんぐうぇ。",
+      "spoken": "まらうい。首都は、りろんぐうぇ。",
+      "file": "audio/country-MWI.mp3",
+      "fanfare": false
+    },
+    "country-MYS": {
+      "countryId": "MYS",
+      "text": "まれーしあ。しゅとは くあらるんぷーる。",
+      "spoken": "まれーしあ。首都は、くあらるんぷーる。",
+      "file": "audio/country-MYS.mp3",
+      "fanfare": false
+    },
+    "country-NAM": {
+      "countryId": "NAM",
+      "text": "なみびあ。しゅとは うぃんとふっく。",
+      "spoken": "なみびあ。首都は、うぃんとふっく。",
+      "file": "audio/country-NAM.mp3",
+      "fanfare": false
+    },
+    "country-NCL": {
+      "countryId": "NCL",
+      "text": "にゅーかれどにあ。ちゅうしんの まちは ぬめあ。",
+      "spoken": "にゅーかれどにあ。中心の町は、ぬめあ。",
+      "file": "audio/country-NCL.mp3",
+      "fanfare": false
+    },
+    "country-NER": {
+      "countryId": "NER",
+      "text": "にじぇーる。しゅとは にあめ。",
+      "spoken": "にじぇーる。首都は、にあめ。",
+      "file": "audio/country-NER.mp3",
+      "fanfare": false
+    },
+    "country-NFK": {
+      "countryId": "NFK",
+      "text": "のーふぉーくとう。ちゅうしんの まちは きんぐすとん。",
+      "spoken": "のーふぉーくとう。中心の町は、きんぐすとん。",
+      "file": "audio/country-NFK.mp3",
+      "fanfare": false
+    },
+    "country-NGA": {
+      "countryId": "NGA",
+      "text": "ないじぇりあ。しゅとは あぶじゃ。",
+      "spoken": "ないじぇりあ。首都は、あぶじゃ。",
+      "file": "audio/country-NGA.mp3",
+      "fanfare": false
+    },
+    "country-NIC": {
+      "countryId": "NIC",
+      "text": "にからぐあ。しゅとは まなぐあ。",
+      "spoken": "にからぐあ。首都は、まなぐあ。",
+      "file": "audio/country-NIC.mp3",
+      "fanfare": false
+    },
+    "country-NIU": {
+      "countryId": "NIU",
+      "text": "にうえ。ちゅうしんの まちは あろふぃ。",
+      "spoken": "にうえ。中心の町は、あろふぃ。",
+      "file": "audio/country-NIU.mp3",
+      "fanfare": false
+    },
+    "country-NLD": {
+      "countryId": "NLD",
+      "text": "おらんだ。しゅとは あむすてるだむ。",
+      "spoken": "おらんだ。首都は、あむすてるだむ。",
+      "file": "audio/country-NLD.mp3",
+      "fanfare": false
+    },
+    "country-NOR": {
+      "countryId": "NOR",
+      "text": "のるうぇー。しゅとは おすろ。",
+      "spoken": "のるうぇー。首都は、おすろ。",
+      "file": "audio/country-NOR.mp3",
+      "fanfare": false
+    },
+    "country-NPL": {
+      "countryId": "NPL",
+      "text": "ねぱーる。しゅとは かとまんず。",
+      "spoken": "ねぱーる。首都は、かとまんず。",
+      "file": "audio/country-NPL.mp3",
+      "fanfare": false
+    },
+    "country-NRU": {
+      "countryId": "NRU",
+      "text": "なうる。ちゅうしんの まちは やれん。",
+      "spoken": "なうる。中心の町は、やれん。",
+      "file": "audio/country-NRU.mp3",
+      "fanfare": false
+    },
+    "country-NZL": {
+      "countryId": "NZL",
+      "text": "にゅーじーらんど。しゅとは うぇりんとん。",
+      "spoken": "にゅーじーらんど。首都は、うぇりんとん。",
+      "file": "audio/country-NZL.mp3",
+      "fanfare": false
+    },
+    "country-OMN": {
+      "countryId": "OMN",
+      "text": "おまーん。しゅとは ますかっと。",
+      "spoken": "おまーん。首都は、ますかっと。",
+      "file": "audio/country-OMN.mp3",
+      "fanfare": false
+    },
+    "country-PAK": {
+      "countryId": "PAK",
+      "text": "ぱきすたん。しゅとは いすらまばーど。",
+      "spoken": "ぱきすたん。首都は、いすらまばーど。",
+      "file": "audio/country-PAK.mp3",
+      "fanfare": false
+    },
+    "country-PAN": {
+      "countryId": "PAN",
+      "text": "ぱなま。しゅとは ぱなましてぃ。",
+      "spoken": "ぱなま。首都は、ぱなましてぃ。",
+      "file": "audio/country-PAN.mp3",
+      "fanfare": false
+    },
+    "country-PCN": {
+      "countryId": "PCN",
+      "text": "ぴとかいんしょとう。ちゅうしんの まちは あだむすたうん。",
+      "spoken": "ぴとかいんしょとう。中心の町は、あだむすたうん。",
+      "file": "audio/country-PCN.mp3",
+      "fanfare": false
+    },
+    "country-PER": {
+      "countryId": "PER",
+      "text": "ぺるー。しゅとは りま。",
+      "spoken": "ぺるー。首都は、りま。",
+      "file": "audio/country-PER.mp3",
+      "fanfare": false
+    },
+    "country-PHL": {
+      "countryId": "PHL",
+      "text": "ふぃりぴん。しゅとは まにら。",
+      "spoken": "ふぃりぴん。首都は、まにら。",
+      "file": "audio/country-PHL.mp3",
+      "fanfare": false
+    },
+    "country-PLW": {
+      "countryId": "PLW",
+      "text": "ぱらお。しゅとは まるきょく。",
+      "spoken": "ぱらお。首都は、まるきょく。",
+      "file": "audio/country-PLW.mp3",
+      "fanfare": false
+    },
+    "country-PNG": {
+      "countryId": "PNG",
+      "text": "ぱぷあにゅーぎにあ。しゅとは ぽーともれすびー。",
+      "spoken": "ぱぷあにゅーぎにあ。首都は、ぽーともれすびー。",
+      "file": "audio/country-PNG.mp3",
+      "fanfare": false
+    },
+    "country-POL": {
+      "countryId": "POL",
+      "text": "ぽーらんど。しゅとは わるしゃわ。",
+      "spoken": "ぽーらんど。首都は、わるしゃわ。",
+      "file": "audio/country-POL.mp3",
+      "fanfare": false
+    },
+    "country-PRI": {
+      "countryId": "PRI",
+      "text": "ぷえるとりこ。ちゅうしんの まちは さんふあん。",
+      "spoken": "ぷえるとりこ。中心の町は、さんふあん。",
+      "file": "audio/country-PRI.mp3",
+      "fanfare": false
+    },
+    "country-PRK": {
+      "countryId": "PRK",
+      "text": "きたちょうせん。しゅとは ぴょんやん。",
+      "spoken": "きたちょうせん。首都は、ぴょんやん。",
+      "file": "audio/country-PRK.mp3",
+      "fanfare": false
+    },
+    "country-PRT": {
+      "countryId": "PRT",
+      "text": "ぽるとがる。しゅとは りすぼん。",
+      "spoken": "ぽるとがる。首都は、りすぼん。",
+      "file": "audio/country-PRT.mp3",
+      "fanfare": false
+    },
+    "country-PRY": {
+      "countryId": "PRY",
+      "text": "ぱらぐあい。しゅとは あすんしおん。",
+      "spoken": "ぱらぐあい。首都は、あすんしおん。",
+      "file": "audio/country-PRY.mp3",
+      "fanfare": false
+    },
+    "country-PSX": {
+      "countryId": "PSX",
+      "text": "ぱれすちな。しゅとは ひがしえるされむ。",
+      "spoken": "ぱれすちな。首都は、ひがしえるされむ。",
+      "file": "audio/country-PSX.mp3",
+      "fanfare": false
+    },
+    "country-PYF": {
+      "countryId": "PYF",
+      "text": "ふらんすりょうぽりねしあ。ちゅうしんの まちは ぱぺーて。",
+      "spoken": "ふらんすりょうぽりねしあ。中心の町は、ぱぺーて。",
+      "file": "audio/country-PYF.mp3",
+      "fanfare": false
+    },
+    "country-QAT": {
+      "countryId": "QAT",
+      "text": "かたーる。しゅとは どーは。",
+      "spoken": "かたーる。首都は、どーは。",
+      "file": "audio/country-QAT.mp3",
+      "fanfare": false
+    },
+    "country-ROU": {
+      "countryId": "ROU",
+      "text": "るーまにあ。しゅとは ぶかれすと。",
+      "spoken": "るーまにあ。首都は、ぶかれすと。",
+      "file": "audio/country-ROU.mp3",
+      "fanfare": false
+    },
+    "country-RUS": {
+      "countryId": "RUS",
+      "text": "ろしあ。しゅとは もすくわ。",
+      "spoken": "ろしあ。首都は、もすくわ。",
+      "file": "audio/country-RUS.mp3",
+      "fanfare": false
+    },
+    "country-RWA": {
+      "countryId": "RWA",
+      "text": "るわんだ。しゅとは きがり。",
+      "spoken": "るわんだ。首都は、きがり。",
+      "file": "audio/country-RWA.mp3",
+      "fanfare": false
+    },
+    "country-SAH": {
+      "countryId": "SAH",
+      "text": "にしさはら。",
+      "spoken": "にしさはら。",
+      "file": "audio/country-SAH.mp3",
+      "fanfare": false
+    },
+    "country-SAU": {
+      "countryId": "SAU",
+      "text": "さうじあらびあ。しゅとは りやど。",
+      "spoken": "さうじあらびあ。首都は、りやど。",
+      "file": "audio/country-SAU.mp3",
+      "fanfare": false
+    },
+    "country-SDN": {
+      "countryId": "SDN",
+      "text": "すーだん。しゅとは はるつーむ。",
+      "spoken": "すーだん。首都は、はるつーむ。",
+      "file": "audio/country-SDN.mp3",
+      "fanfare": false
+    },
+    "country-SDS": {
+      "countryId": "SDS",
+      "text": "みなみすーだん。しゅとは じゅば。",
+      "spoken": "みなみすーだん。首都は、じゅば。",
+      "file": "audio/country-SDS.mp3",
+      "fanfare": false
+    },
+    "country-SEN": {
+      "countryId": "SEN",
+      "text": "せねがる。しゅとは だかーる。",
+      "spoken": "せねがる。首都は、だかーる。",
+      "file": "audio/country-SEN.mp3",
+      "fanfare": false
+    },
+    "country-SGP": {
+      "countryId": "SGP",
+      "text": "しんがぽーる。しゅとは しんがぽーる。",
+      "spoken": "しんがぽーる。首都は、しんがぽーる。",
+      "file": "audio/country-SGP.mp3",
+      "fanfare": false
+    },
+    "country-SGS": {
+      "countryId": "SGS",
+      "text": "さうすじょーじあ・さうすさんどうぃっちしょとう。ちゅうしんの まちは きんぐえどわーどぽいんと。",
+      "spoken": "さうすじょーじあ・さうすさんどうぃっちしょとう。中心の町は、きんぐえどわーどぽいんと。",
+      "file": "audio/country-SGS.mp3",
+      "fanfare": false
+    },
+    "country-SHN": {
+      "countryId": "SHN",
+      "text": "せんとへれな。ちゅうしんの まちは じぇーむずたうん。",
+      "spoken": "せんとへれな。中心の町は、じぇーむずたうん。",
+      "file": "audio/country-SHN.mp3",
+      "fanfare": false
+    },
+    "country-SLB": {
+      "countryId": "SLB",
+      "text": "そろもんしょとう。しゅとは ほにあら。",
+      "spoken": "そろもんしょとう。首都は、ほにあら。",
+      "file": "audio/country-SLB.mp3",
+      "fanfare": false
+    },
+    "country-SLE": {
+      "countryId": "SLE",
+      "text": "しえられおね。しゅとは ふりーたうん。",
+      "spoken": "しえられおね。首都は、ふりーたうん。",
+      "file": "audio/country-SLE.mp3",
+      "fanfare": false
+    },
+    "country-SLV": {
+      "countryId": "SLV",
+      "text": "えるさるばどる。しゅとは さんさるばどる。",
+      "spoken": "えるさるばどる。首都は、さんさるばどる。",
+      "file": "audio/country-SLV.mp3",
+      "fanfare": false
+    },
+    "country-SMR": {
+      "countryId": "SMR",
+      "text": "さんまりの。しゅとは さんまりの。",
+      "spoken": "さんまりの。首都は、さんまりの。",
+      "file": "audio/country-SMR.mp3",
+      "fanfare": false
+    },
+    "country-SOL": {
+      "countryId": "SOL",
+      "text": "そまりらんど。しゅとは はるげいさ。",
+      "spoken": "そまりらんど。首都は、はるげいさ。",
+      "file": "audio/country-SOL.mp3",
+      "fanfare": false
+    },
+    "country-SOM": {
+      "countryId": "SOM",
+      "text": "そまりあ。しゅとは もがでぃしゅ。",
+      "spoken": "そまりあ。首都は、もがでぃしゅ。",
+      "file": "audio/country-SOM.mp3",
+      "fanfare": false
+    },
+    "country-SPM": {
+      "countryId": "SPM",
+      "text": "さんぴえーる・みくろん。ちゅうしんの まちは さんぴえーる。",
+      "spoken": "さんぴえーる・みくろん。中心の町は、さんぴえーる。",
+      "file": "audio/country-SPM.mp3",
+      "fanfare": false
+    },
+    "country-SRB": {
+      "countryId": "SRB",
+      "text": "せるびあ。しゅとは べおぐらーど。",
+      "spoken": "せるびあ。首都は、べおぐらーど。",
+      "file": "audio/country-SRB.mp3",
+      "fanfare": false
+    },
+    "country-STP": {
+      "countryId": "STP",
+      "text": "さんとめ・ぷりんしぺ。しゅとは さんとめ。",
+      "spoken": "さんとめ・ぷりんしぺ。首都は、さんとめ。",
+      "file": "audio/country-STP.mp3",
+      "fanfare": false
+    },
+    "country-SUR": {
+      "countryId": "SUR",
+      "text": "すりなむ。しゅとは ぱらまりぼ。",
+      "spoken": "すりなむ。首都は、ぱらまりぼ。",
+      "file": "audio/country-SUR.mp3",
+      "fanfare": false
+    },
+    "country-SVK": {
+      "countryId": "SVK",
+      "text": "すろばきあ。しゅとは ぶらちすらば。",
+      "spoken": "すろばきあ。首都は、ぶらちすらば。",
+      "file": "audio/country-SVK.mp3",
+      "fanfare": false
+    },
+    "country-SVN": {
+      "countryId": "SVN",
+      "text": "すろべにあ。しゅとは りゅぶりゃな。",
+      "spoken": "すろべにあ。首都は、りゅぶりゃな。",
+      "file": "audio/country-SVN.mp3",
+      "fanfare": false
+    },
+    "country-SWE": {
+      "countryId": "SWE",
+      "text": "すうぇーでん。しゅとは すとっくほるむ。",
+      "spoken": "すうぇーでん。首都は、すとっくほるむ。",
+      "file": "audio/country-SWE.mp3",
+      "fanfare": false
+    },
+    "country-SWZ": {
+      "countryId": "SWZ",
+      "text": "えすわてぃに。しゅとは むばばーね。",
+      "spoken": "エスワティニ。首都は、ムババーネ。",
+      "file": "audio/country-SWZ.mp3",
+      "fanfare": false
+    },
+    "country-SXM": {
+      "countryId": "SXM",
+      "text": "しんとまーるてん。ちゅうしんの まちは ふぃりっぷすぶるふ。",
+      "spoken": "しんとまーるてん。中心の町は、ふぃりっぷすぶるふ。",
+      "file": "audio/country-SXM.mp3",
+      "fanfare": false
+    },
+    "country-SYC": {
+      "countryId": "SYC",
+      "text": "せーしぇる。しゅとは びくとりあ。",
+      "spoken": "せーしぇる。首都は、びくとりあ。",
+      "file": "audio/country-SYC.mp3",
+      "fanfare": false
+    },
+    "country-SYR": {
+      "countryId": "SYR",
+      "text": "しりあ。しゅとは だますかす。",
+      "spoken": "しりあ。首都は、だますかす。",
+      "file": "audio/country-SYR.mp3",
+      "fanfare": false
+    },
+    "country-TCA": {
+      "countryId": "TCA",
+      "text": "たーくす・かいこすしょとう。ちゅうしんの まちは こっくばーんたうん。",
+      "spoken": "たーくす・かいこすしょとう。中心の町は、こっくばーんたうん。",
+      "file": "audio/country-TCA.mp3",
+      "fanfare": false
+    },
+    "country-TCD": {
+      "countryId": "TCD",
+      "text": "ちゃど。しゅとは んじゃめな。",
+      "spoken": "ちゃど。首都は、んじゃめな。",
+      "file": "audio/country-TCD.mp3",
+      "fanfare": false
+    },
+    "country-TGO": {
+      "countryId": "TGO",
+      "text": "とーご。しゅとは ろめ。",
+      "spoken": "とーご。首都は、ろめ。",
+      "file": "audio/country-TGO.mp3",
+      "fanfare": false
+    },
+    "country-THA": {
+      "countryId": "THA",
+      "text": "たい。しゅとは ばんこく。",
+      "spoken": "たい。首都は、ばんこく。",
+      "file": "audio/country-THA.mp3",
+      "fanfare": false
+    },
+    "country-TJK": {
+      "countryId": "TJK",
+      "text": "たじきすたん。しゅとは どぅしゃんべ。",
+      "spoken": "たじきすたん。首都は、どぅしゃんべ。",
+      "file": "audio/country-TJK.mp3",
+      "fanfare": false
+    },
+    "country-TKM": {
+      "countryId": "TKM",
+      "text": "とるくめにすたん。しゅとは あしがばーと。",
+      "spoken": "とるくめにすたん。首都は、あしがばーと。",
+      "file": "audio/country-TKM.mp3",
+      "fanfare": false
+    },
+    "country-TLS": {
+      "countryId": "TLS",
+      "text": "ひがしてぃもーる。しゅとは でぃり。",
+      "spoken": "東ティモール。首都は、ディリ。",
+      "file": "audio/country-TLS.mp3",
+      "fanfare": false
+    },
+    "country-TON": {
+      "countryId": "TON",
+      "text": "とんが。しゅとは ぬくあろふぁ。",
+      "spoken": "とんが。首都は、ぬくあろふぁ。",
+      "file": "audio/country-TON.mp3",
+      "fanfare": false
+    },
+    "country-TTO": {
+      "countryId": "TTO",
+      "text": "とりにだーど・とばご。しゅとは ぽーとおぶすぺいん。",
+      "spoken": "とりにだーど・とばご。首都は、ぽーとおぶすぺいん。",
+      "file": "audio/country-TTO.mp3",
+      "fanfare": false
+    },
+    "country-TUN": {
+      "countryId": "TUN",
+      "text": "ちゅにじあ。しゅとは ちゅにす。",
+      "spoken": "ちゅにじあ。首都は、ちゅにす。",
+      "file": "audio/country-TUN.mp3",
+      "fanfare": false
+    },
+    "country-TUR": {
+      "countryId": "TUR",
+      "text": "とるこ。しゅとは あんから。",
+      "spoken": "とるこ。首都は、あんから。",
+      "file": "audio/country-TUR.mp3",
+      "fanfare": false
+    },
+    "country-TUV": {
+      "countryId": "TUV",
+      "text": "つばる。しゅとは ふなふてぃ。",
+      "spoken": "つばる。首都は、ふなふてぃ。",
+      "file": "audio/country-TUV.mp3",
+      "fanfare": false
+    },
+    "country-TWN": {
+      "countryId": "TWN",
+      "text": "たいわん。しゅとは たいぺい。",
+      "spoken": "たいわん。首都は、たいぺい。",
+      "file": "audio/country-TWN.mp3",
+      "fanfare": false
+    },
+    "country-TZA": {
+      "countryId": "TZA",
+      "text": "たんざにあ。しゅとは どどま。",
+      "spoken": "たんざにあ。首都は、どどま。",
+      "file": "audio/country-TZA.mp3",
+      "fanfare": false
+    },
+    "country-UGA": {
+      "countryId": "UGA",
+      "text": "うがんだ。しゅとは かんぱら。",
+      "spoken": "うがんだ。首都は、かんぱら。",
+      "file": "audio/country-UGA.mp3",
+      "fanfare": false
+    },
+    "country-UKR": {
+      "countryId": "UKR",
+      "text": "うくらいな。しゅとは きーう。",
+      "spoken": "うくらいな。首都は、きーう。",
+      "file": "audio/country-UKR.mp3",
+      "fanfare": false
+    },
+    "country-URY": {
+      "countryId": "URY",
+      "text": "うるぐあい。しゅとは もんてびでお。",
+      "spoken": "うるぐあい。首都は、もんてびでお。",
+      "file": "audio/country-URY.mp3",
+      "fanfare": false
+    },
+    "country-USA": {
+      "countryId": "USA",
+      "text": "あめりか。しゅとは わしんとん。",
+      "spoken": "あめりか。首都は、わしんとん。",
+      "file": "audio/country-USA.mp3",
+      "fanfare": false
+    },
+    "country-UZB": {
+      "countryId": "UZB",
+      "text": "うずべきすたん。しゅとは たしけんと。",
+      "spoken": "うずべきすたん。首都は、たしけんと。",
+      "file": "audio/country-UZB.mp3",
+      "fanfare": false
+    },
+    "country-VAT": {
+      "countryId": "VAT",
+      "text": "ばちかん。しゅとは ばちかん。",
+      "spoken": "ばちかん。首都は、ばちかん。",
+      "file": "audio/country-VAT.mp3",
+      "fanfare": false
+    },
+    "country-VCT": {
+      "countryId": "VCT",
+      "text": "せんとびんせんと・ぐれなでぃーん。しゅとは きんぐすたうん。",
+      "spoken": "せんとびんせんと・ぐれなでぃーん。首都は、きんぐすたうん。",
+      "file": "audio/country-VCT.mp3",
+      "fanfare": false
+    },
+    "country-VEN": {
+      "countryId": "VEN",
+      "text": "べねずえら。しゅとは からかす。",
+      "spoken": "べねずえら。首都は、からかす。",
+      "file": "audio/country-VEN.mp3",
+      "fanfare": false
+    },
+    "country-VGB": {
+      "countryId": "VGB",
+      "text": "いぎりすりょうばーじんしょとう。ちゅうしんの まちは ろーどたうん。",
+      "spoken": "いぎりすりょうばーじんしょとう。中心の町は、ろーどたうん。",
+      "file": "audio/country-VGB.mp3",
+      "fanfare": false
+    },
+    "country-VIR": {
+      "countryId": "VIR",
+      "text": "あめりかりょうばーじんしょとう。ちゅうしんの まちは しゃーろっとあまりー。",
+      "spoken": "あめりかりょうばーじんしょとう。中心の町は、しゃーろっとあまりー。",
+      "file": "audio/country-VIR.mp3",
+      "fanfare": false
+    },
+    "country-VNM": {
+      "countryId": "VNM",
+      "text": "べとなむ。しゅとは はのい。",
+      "spoken": "べとなむ。首都は、はのい。",
+      "file": "audio/country-VNM.mp3",
+      "fanfare": false
+    },
+    "country-VUT": {
+      "countryId": "VUT",
+      "text": "ばぬあつ。しゅとは ぽーとびら。",
+      "spoken": "ばぬあつ。首都は、ぽーとびら。",
+      "file": "audio/country-VUT.mp3",
+      "fanfare": false
+    },
+    "country-WLF": {
+      "countryId": "WLF",
+      "text": "うぉりす・ふつな。ちゅうしんの まちは またうとぅ。",
+      "spoken": "ウォリス・フツナ。中心の町は、マタウトゥ。",
+      "file": "audio/country-WLF.mp3",
+      "fanfare": false
+    },
+    "country-WSM": {
+      "countryId": "WSM",
+      "text": "さもあ。しゅとは あぴあ。",
+      "spoken": "さもあ。首都は、あぴあ。",
+      "file": "audio/country-WSM.mp3",
+      "fanfare": false
+    },
+    "country-YEM": {
+      "countryId": "YEM",
+      "text": "いえめん。しゅとは さなあ。",
+      "spoken": "いえめん。首都は、さなあ。",
+      "file": "audio/country-YEM.mp3",
+      "fanfare": false
+    },
+    "country-ZAF": {
+      "countryId": "ZAF",
+      "text": "みなみあふりか。しゅとは ぷれとりあ。",
+      "spoken": "みなみあふりか。首都は、ぷれとりあ。",
+      "file": "audio/country-ZAF.mp3",
+      "fanfare": false
+    },
+    "country-ZMB": {
+      "countryId": "ZMB",
+      "text": "ざんびあ。しゅとは るさか。",
+      "spoken": "ざんびあ。首都は、るさか。",
+      "file": "audio/country-ZMB.mp3",
+      "fanfare": false
+    },
+    "country-ZWE": {
+      "countryId": "ZWE",
+      "text": "じんばぶえ。しゅとは はられ。",
+      "spoken": "じんばぶえ。首都は、はられ。",
+      "file": "audio/country-ZWE.mp3",
+      "fanfare": false
+    },
+    "find-JPN": {
+      "countryId": "JPN",
+      "text": "にほんは どこ？",
+      "spoken": "にほんは、どこ？",
+      "file": "audio/find-JPN.mp3",
+      "fanfare": false
+    },
+    "find-AUS": {
+      "countryId": "AUS",
+      "text": "おーすとらりあは どこ？",
+      "spoken": "おーすとらりあは、どこ？",
+      "file": "audio/find-AUS.mp3",
+      "fanfare": false
+    },
+    "find-CHN": {
+      "countryId": "CHN",
+      "text": "ちゅうごくは どこ？",
+      "spoken": "ちゅうごくは、どこ？",
+      "file": "audio/find-CHN.mp3",
+      "fanfare": false
+    },
+    "find-IND": {
+      "countryId": "IND",
+      "text": "いんどは どこ？",
+      "spoken": "いんどは、どこ？",
+      "file": "audio/find-IND.mp3",
+      "fanfare": false
+    },
+    "find-THA": {
+      "countryId": "THA",
+      "text": "たいは どこ？",
+      "spoken": "たいは、どこ？",
+      "file": "audio/find-THA.mp3",
+      "fanfare": false
+    },
+    "find-CAN": {
+      "countryId": "CAN",
+      "text": "かなだは どこ？",
+      "spoken": "かなだは、どこ？",
+      "file": "audio/find-CAN.mp3",
+      "fanfare": false
+    },
+    "find-USA": {
+      "countryId": "USA",
+      "text": "あめりかは どこ？",
+      "spoken": "あめりかは、どこ？",
+      "file": "audio/find-USA.mp3",
+      "fanfare": false
+    },
+    "find-MEX": {
+      "countryId": "MEX",
+      "text": "めきしこは どこ？",
+      "spoken": "めきしこは、どこ？",
+      "file": "audio/find-MEX.mp3",
+      "fanfare": false
+    },
+    "find-BRA": {
+      "countryId": "BRA",
+      "text": "ぶらじるは どこ？",
+      "spoken": "ぶらじるは、どこ？",
+      "file": "audio/find-BRA.mp3",
+      "fanfare": false
+    },
+    "find-ARG": {
+      "countryId": "ARG",
+      "text": "あるぜんちんは どこ？",
+      "spoken": "あるぜんちんは、どこ？",
+      "file": "audio/find-ARG.mp3",
+      "fanfare": false
+    },
+    "find-GBR": {
+      "countryId": "GBR",
+      "text": "いぎりすは どこ？",
+      "spoken": "いぎりすは、どこ？",
+      "file": "audio/find-GBR.mp3",
+      "fanfare": false
+    },
+    "find-FRA": {
+      "countryId": "FRA",
+      "text": "ふらんすは どこ？",
+      "spoken": "ふらんすは、どこ？",
+      "file": "audio/find-FRA.mp3",
+      "fanfare": false
+    },
+    "find-DEU": {
+      "countryId": "DEU",
+      "text": "どいつは どこ？",
+      "spoken": "どいつは、どこ？",
+      "file": "audio/find-DEU.mp3",
+      "fanfare": false
+    },
+    "find-ITA": {
+      "countryId": "ITA",
+      "text": "いたりあは どこ？",
+      "spoken": "いたりあは、どこ？",
+      "file": "audio/find-ITA.mp3",
+      "fanfare": false
+    },
+    "find-EGY": {
+      "countryId": "EGY",
+      "text": "えじぷとは どこ？",
+      "spoken": "えじぷとは、どこ？",
+      "file": "audio/find-EGY.mp3",
+      "fanfare": false
+    },
+    "find-ZAF": {
+      "countryId": "ZAF",
+      "text": "みなみあふりかは どこ？",
+      "spoken": "みなみあふりかは、どこ？",
+      "file": "audio/find-ZAF.mp3",
+      "fanfare": false
+    },
+    "explore": {
+      "countryId": null,
+      "text": "じゆうに さわって、くにを みつけよう。",
+      "spoken": "じゆうに さわって、くにを みつけよう。",
+      "file": "audio/explore.mp3",
+      "fanfare": false
+    },
+    "find": {
+      "countryId": null,
+      "text": "くにさがし。",
+      "spoken": "くにさがし。",
+      "file": "audio/find.mp3",
+      "fanfare": false
+    },
+    "flags": {
+      "countryId": null,
+      "text": "こっきクイズ。この こっきの くには どこ？",
+      "spoken": "こっきクイズ。この こっきの くには どこ？",
+      "file": "audio/flags.mp3",
+      "fanfare": false
+    },
+    "flag-question": {
+      "countryId": null,
+      "text": "この こっきの くには どこ？",
+      "spoken": "この こっきの くには どこ？",
+      "file": "audio/flag-question.mp3",
+      "fanfare": false
+    },
+    "correct": {
+      "countryId": null,
+      "text": "せいかい！ すごいね！",
+      "spoken": "せいかい！ すごいね！",
+      "file": "audio/correct.mp3",
+      "fanfare": true
+    },
+    "wrong": {
+      "countryId": null,
+      "text": "ちがうよ、もういちど。",
+      "spoken": "ちがうよ、もういちど。",
+      "file": "audio/wrong.mp3",
+      "fanfare": false
+    },
+    "hint": {
+      "countryId": null,
+      "text": "ちがうよ。ひかっている ところを さわってね。",
+      "spoken": "ちがうよ。ひかっている ところを さわってね。",
+      "file": "audio/hint.mp3",
+      "fanfare": false
+    }
+  }
+}
