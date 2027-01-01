@@ -39,7 +39,7 @@
     "country-ALD": {
       "countryId": "ALD",
       "text": "おーらんどしょとう。ちゅうしんの まちは まりえはむん。",
-      "spoken": "おーらんどしょとう。中心の町は、まりえはむん。",
+      "spoken": "おーらんどしょとう。中心の町は、マリエハムン。",
       "file": "audio/country-ALD.mp3",
       "fanfare": false
     },
@@ -151,7 +151,7 @@
     "country-BFA": {
       "countryId": "BFA",
       "text": "ぶるきなふぁそ。しゅとは わがどぅぐー。",
-      "spoken": "ぶるきなふぁそ。首都は、わがどぅぐー。",
+      "spoken": "ぶるきなふぁそ。首都は、ワガドゥグー。",
       "file": "audio/country-BFA.mp3",
       "fanfare": false
     },
@@ -179,14 +179,14 @@
     "country-BHS": {
       "countryId": "BHS",
       "text": "ばはま。しゅとは なっそう。",
-      "spoken": "ばはま。首都は、なっそう。",
+      "spoken": "バハマ。首都は、なっそう。",
       "file": "audio/country-BHS.mp3",
       "fanfare": false
     },
     "country-BIH": {
       "countryId": "BIH",
       "text": "ぼすにあ・へるつぇごびな。しゅとは さらえぼ。",
-      "spoken": "ぼすにあ・へるつぇごびな。首都は、さらえぼ。",
+      "spoken": "ボスニア・ヘルツェゴビナ。首都は、さらえぼ。",
       "file": "audio/country-BIH.mp3",
       "fanfare": false
     },
@@ -256,7 +256,7 @@
     "country-BWA": {
       "countryId": "BWA",
       "text": "ぼつわな。しゅとは はぼろーね。",
-      "spoken": "ぼつわな。首都は、はぼろーね。",
+      "spoken": "ぼつわな。首都は、ハボローネ。",
       "file": "audio/country-BWA.mp3",
       "fanfare": false
     },
@@ -284,7 +284,7 @@
     "country-CHL": {
       "countryId": "CHL",
       "text": "ちり。しゅとは さんてぃあご。",
-      "spoken": "ちり。首都は、さんてぃあご。",
+      "spoken": "ちり。首都は、サンティアゴ。",
       "file": "audio/country-CHL.mp3",
       "fanfare": false
     },
@@ -293,7 +293,15 @@
       "text": "ちゅうごく。しゅとは ぺきん。",
       "spoken": "ちゅうごく。首都は、ぺきん。",
       "file": "audio/country-CHN.mp3",
-      "fanfare": false
+      "fanfare": false,
+      "readings": {
+        "ちゅうごく。": "チュ'ーゴク",
+        "首都は、ぺきん。": "シュ'トワ/ペ'キン"
+      },
+      "synthesis": {
+        "speed": 0.9,
+        "seed": 7
+      }
     },
     "country-CIV": {
       "countryId": "CIV",
@@ -396,7 +404,7 @@
     "country-CZE": {
       "countryId": "CZE",
       "text": "ちぇこ。しゅとは ぷらは。",
-      "spoken": "ちぇこ。首都は、ぷらは。",
+      "spoken": "チェコ。首都は、プラハ。",
       "file": "audio/country-CZE.mp3",
       "fanfare": false
     },
@@ -424,7 +432,7 @@
     "country-DNK": {
       "countryId": "DNK",
       "text": "でんまーく。しゅとは こぺんはーげん。",
-      "spoken": "でんまーく。首都は、こぺんはーげん。",
+      "spoken": "でんまーく。首都は、コペンハーゲン。",
       "file": "audio/country-DNK.mp3",
       "fanfare": false
     },
@@ -438,7 +446,7 @@
     "country-DZA": {
       "countryId": "DZA",
       "text": "あるじぇりあ。しゅとは あるじぇ。",
-      "spoken": "あるじぇりあ。首都は、あるじぇ。",
+      "spoken": "アルジェリア。首都は、アルジェ。",
       "file": "audio/country-DZA.mp3",
       "fanfare": false
     },
@@ -501,7 +509,7 @@
     "country-FLK": {
       "countryId": "FLK",
       "text": "ふぉーくらんどしょとう。ちゅうしんの まちは すたんりー。",
-      "spoken": "ふぉーくらんどしょとう。中心の町は、すたんりー。",
+      "spoken": "フォークランド諸島。中心の町は、すたんりー。",
       "file": "audio/country-FLK.mp3",
       "fanfare": false
     },
@@ -515,7 +523,7 @@
     "country-FRO": {
       "countryId": "FRO",
       "text": "ふぇろーしょとう。ちゅうしんの まちは とーるすはうん。",
-      "spoken": "ふぇろーしょとう。中心の町は、とーるすはうん。",
+      "spoken": "ふぇろーしょとう。中心の町は、トールスハウン。",
       "file": "audio/country-FRO.mp3",
       "fanfare": false
     },
@@ -781,7 +789,7 @@
     "country-KAS": {
       "countryId": "KAS",
       "text": "しあちぇんひょうが。",
-      "spoken": "しあちぇんひょうが。",
+      "spoken": "シアチェン氷河。",
       "file": "audio/country-KAS.mp3",
       "fanfare": false
     },
@@ -844,7 +852,7 @@
     "country-KWT": {
       "countryId": "KWT",
       "text": "くうぇーと。しゅとは くうぇーとしてぃ。",
-      "spoken": "くうぇーと。首都は、くうぇーとしてぃ。",
+      "spoken": "クウェート。首都は、クウェートシティ。",
       "file": "audio/country-KWT.mp3",
       "fanfare": false
     },
@@ -1019,7 +1027,7 @@
     "country-MNE": {
       "countryId": "MNE",
       "text": "もんてねぐろ。しゅとは ぽどごりつぁ。",
-      "spoken": "もんてねぐろ。首都は、ぽどごりつぁ。",
+      "spoken": "もんてねぐろ。首都は、ポドゴリツァ。",
       "file": "audio/country-MNE.mp3",
       "fanfare": false
     },
@@ -1068,7 +1076,7 @@
     "country-MWI": {
       "countryId": "MWI",
       "text": "まらうい。しゅとは りろんぐうぇ。",
-      "spoken": "まらうい。首都は、りろんぐうぇ。",
+      "spoken": "まらうい。首都は、リロングウェ。",
       "file": "audio/country-MWI.mp3",
       "fanfare": false
     },
@@ -1096,21 +1104,21 @@
     "country-NER": {
       "countryId": "NER",
       "text": "にじぇーる。しゅとは にあめ。",
-      "spoken": "にじぇーる。首都は、にあめ。",
+      "spoken": "ニジェール。首都は、にあめ。",
       "file": "audio/country-NER.mp3",
       "fanfare": false
     },
     "country-NFK": {
       "countryId": "NFK",
       "text": "のーふぉーくとう。ちゅうしんの まちは きんぐすとん。",
-      "spoken": "のーふぉーくとう。中心の町は、きんぐすとん。",
+      "spoken": "ノーフォーク島。中心の町は、きんぐすとん。",
       "file": "audio/country-NFK.mp3",
       "fanfare": false
     },
     "country-NGA": {
       "countryId": "NGA",
       "text": "ないじぇりあ。しゅとは あぶじゃ。",
-      "spoken": "ないじぇりあ。首都は、あぶじゃ。",
+      "spoken": "ナイジェリア。首都は、あぶじゃ。",
       "file": "audio/country-NGA.mp3",
       "fanfare": false
     },
@@ -1138,7 +1146,7 @@
     "country-NOR": {
       "countryId": "NOR",
       "text": "のるうぇー。しゅとは おすろ。",
-      "spoken": "のるうぇー。首都は、おすろ。",
+      "spoken": "ノルウェー。首都は、おすろ。",
       "file": "audio/country-NOR.mp3",
       "fanfare": false
     },
@@ -1159,7 +1167,7 @@
     "country-NZL": {
       "countryId": "NZL",
       "text": "にゅーじーらんど。しゅとは うぇりんとん。",
-      "spoken": "にゅーじーらんど。首都は、うぇりんとん。",
+      "spoken": "にゅーじーらんど。首都は、ウェリントン。",
       "file": "audio/country-NZL.mp3",
       "fanfare": false
     },
@@ -1271,7 +1279,7 @@
     "country-QAT": {
       "countryId": "QAT",
       "text": "かたーる。しゅとは どーは。",
-      "spoken": "かたーる。首都は、どーは。",
+      "spoken": "かたーる。首都は、ドーハ。",
       "file": "audio/country-QAT.mp3",
       "fanfare": false
     },
@@ -1287,7 +1295,11 @@
       "text": "ろしあ。しゅとは もすくわ。",
       "spoken": "ろしあ。首都は、もすくわ。",
       "file": "audio/country-RUS.mp3",
-      "fanfare": false
+      "fanfare": false,
+      "readings": {
+        "ろしあ。": "ロ'シア",
+        "首都は、もすくわ。": "シュ'トワ/モス'クワ"
+      }
     },
     "country-RWA": {
       "countryId": "RWA",
@@ -1348,7 +1360,7 @@
     "country-SHN": {
       "countryId": "SHN",
       "text": "せんとへれな。ちゅうしんの まちは じぇーむずたうん。",
-      "spoken": "せんとへれな。中心の町は、じぇーむずたうん。",
+      "spoken": "せんとへれな。中心の町は、ジェームズタウン。",
       "file": "audio/country-SHN.mp3",
       "fanfare": false
     },
@@ -1439,7 +1451,7 @@
     "country-SWE": {
       "countryId": "SWE",
       "text": "すうぇーでん。しゅとは すとっくほるむ。",
-      "spoken": "すうぇーでん。首都は、すとっくほるむ。",
+      "spoken": "スウェーデン。首都は、すとっくほるむ。",
       "file": "audio/country-SWE.mp3",
       "fanfare": false
     },
@@ -1460,7 +1472,7 @@
     "country-SYC": {
       "countryId": "SYC",
       "text": "せーしぇる。しゅとは びくとりあ。",
-      "spoken": "せーしぇる。首都は、びくとりあ。",
+      "spoken": "セーシェル。首都は、びくとりあ。",
       "file": "audio/country-SYC.mp3",
       "fanfare": false
     },
@@ -1502,7 +1514,7 @@
     "country-TJK": {
       "countryId": "TJK",
       "text": "たじきすたん。しゅとは どぅしゃんべ。",
-      "spoken": "たじきすたん。首都は、どぅしゃんべ。",
+      "spoken": "たじきすたん。首都は、ドゥシャンベ。",
       "file": "audio/country-TJK.mp3",
       "fanfare": false
     },
@@ -1551,7 +1563,7 @@
     "country-TUV": {
       "countryId": "TUV",
       "text": "つばる。しゅとは ふなふてぃ。",
-      "spoken": "つばる。首都は、ふなふてぃ。",
+      "spoken": "つばる。首都は、フナフティ。",
       "file": "audio/country-TUV.mp3",
       "fanfare": false
     },
@@ -1642,7 +1654,7 @@
     "country-VNM": {
       "countryId": "VNM",
       "text": "べとなむ。しゅとは はのい。",
-      "spoken": "べとなむ。首都は、はのい。",
+      "spoken": "べとなむ。首都は、ハノイ。",
       "file": "audio/country-VNM.mp3",
       "fanfare": false
     },

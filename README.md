@@ -46,7 +46,10 @@ Playwright はビルド済みアプリを Headless Chromium のデスクトッ�
 CHIBI="$HOME/workspace/chibi-tts"
 "$CHIBI/.venv/bin/python" scripts/audio.py --models "$CHIBI" --missing-only
 
-# 文面を変更した場合など、全件を作り直す（既存 MP3 は上書き）
+# 読みを修正した音声だけ再生成する（ID は manifest.json を参照）
+"$CHIBI/.venv/bin/python" scripts/audio.py --models "$CHIBI" --only country-CHN country-RUS
+
+# 全件を作り直す（既存 MP3 は上書き）
 "$CHIBI/.venv/bin/python" scripts/audio.py --models "$CHIBI"
 npm run verify:audio
 npm run build
@@ -67,6 +70,8 @@ hf download simulacra-inc/chibi-tts config.json model.safetensors \
 hf download simulacra-inc/chibi-yomi config.json model.safetensors words.tsv \
   --revision d76d99c3c193db5bdd3086cb1723e80fb70749fd --local-dir "$CHIBI/chibi-yomi"
 ```
+
+読みの調整は `scripts/audio.py` の `COUNTRY_SPOKEN`・`CITY_SPOKEN`（合成用の表記）、または `READINGS`（文ごとの明示的な chibi-yomi 読み）で行い、表示文は変えません。ビルド後の再生 URL には MP3 の内容に応じたバージョンが付きます。
 
 検証スクリプトは地図とラベルの ID、マニフェストとファイル集合を照合し、全件をデコードして長さと非無音を検査します。`--missing-only` は文面を変更した既存 MP3 を更新しないのでご注意ください。
 

@@ -28,7 +28,8 @@ function play(key) {
   voice.pause();
   // Reuse the element and start here (no await/fetch before play) so Safari
   // can authorize the very first tap, including replay after an interruption.
-  voice.src = `${import.meta.env.BASE_URL}audio/${key}.mp3`;
+  const version = __AUDIO_VERSIONS__[key];
+  voice.src = `${import.meta.env.BASE_URL}audio/${key}.mp3${version ? `?v=${version}` : ''}`;
   const onFailure = () => {
     if (request === playback) audioStatus.hidden = false;
   };
