@@ -3,12 +3,23 @@
   <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+    <script>
+      // Safari can ignore the viewport zoom limits. Cancel native gestures before
+      // the app module loads; the globe handles Pointer Events independently.
+      const gestureOptions = { capture: true, passive: false };
+      for (const type of ['gesturestart', 'gesturechange', 'gestureend']) {
+        document.addEventListener(type, event => event.preventDefault(), gestureOptions);
+      }
+      document.addEventListener('touchmove', event => {
+        if (event.touches.length > 1 && event.cancelable) event.preventDefault();
+      }, gestureOptions);
+    </script>
     <meta name="theme-color" content="#071725">
     <meta name="apple-mobile-web-app-capable" content="yes">
     <title>しゃべる地球儀</title>
     <link rel="icon" href="./globe.svg" type="image/svg+xml">
-    <script type="module" crossorigin src="./assets/index-DT1838Tu.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-BEi1rc_J.css">
+    <script type="module" crossorigin src="./assets/index-B2i2yLXp.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-BAipROAb.css">
   </head>
   <body>
     <svg class="symbols" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -17,6 +28,7 @@
       <symbol id="i-flag" viewBox="0 0 24 24"><path d="M5 21V4c5-4 9 4 14 0v10c-5 4-9-4-14 0"/></symbol>
       <symbol id="i-audio" viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3zM16 9a4 4 0 0 1 0 6m2-9a8 8 0 0 1 0 12"/></symbol>
       <symbol id="i-arrow" viewBox="0 0 24 24"><path d="m13 5 7 7-7 7M4 12h16"/></symbol>
+      <symbol id="i-reset" viewBox="0 0 24 24"><path d="M4 11a8 8 0 1 1 2 7M4 5v6h6"/></symbol>
       <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 2c0 6-4 10-10 10 6 0 10 4 10 10 0-6 4-10 10-10C16 12 12 8 12 2Z"/></symbol>
     </svg>
     <main class="app" data-mode="explore">
@@ -32,7 +44,8 @@
       <section class="stage" aria-label="ちきゅうぎ">
         <canvas id="globe" tabindex="0" aria-label="ちきゅうぎ。ゆびで うごかして、くにを さわってね" aria-describedby="controls"></canvas>
         <div class="stage-top" aria-hidden="true"><span class="signal"></span> ちきゅうを たんけん</div>
-        <div class="stage-bottom" id="controls">ゆびで まわす <span>・</span> ２ほんで おおきく</div>
+        <button id="reset-view" class="reset-view" type="button"><svg aria-hidden="true"><use href="#i-reset"/></svg>もどす</button>
+        <div class="stage-bottom" id="controls">ゆびで まわす <span>・</span> ２ほんで おおきさを かえる</div>
       </section>
       <section class="panel" aria-labelledby="card-label">
         <div class="card-top"><span class="signal"></span><span id="card-label">じゆうにさわる</span><svg aria-hidden="true"><use href="#i-spark"/></svg></div>
