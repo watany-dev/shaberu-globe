@@ -9,6 +9,8 @@ const colors = ['#83ad86', '#b8aa79', '#76a99f', '#95ad74', '#6c9e84', '#9cb69b'
 const radians = Math.PI / 180;
 const clamp = (n, min, max) => Math.max(min, Math.min(max, n));
 const tapSlop = 8;
+const minPinchDistance = 8;
+const minZoom = 1, maxZoom = 100;
 
 export function createGlobe(canvas, onTap) {
   const context = canvas.getContext('2d');
@@ -16,7 +18,7 @@ export function createGlobe(canvas, onTap) {
   const trace = geoPath(projection);
   const pointers = new Map();
   let [lon, lat] = quiz.JPN;
-  let zoom = 1;
+  let zoom = minZoom;
   let width = 0, height = 0, radius = 1, dpr = 1;
   let selected, highlight, paths = [], mesh;
   let geometryDirty = true, frame = 0;
@@ -127,15 +129,23 @@ export function createGlobe(canvas, onTap) {
     schedule(true);
   }
 
-  function enlarge(factor) {
-    zoom = clamp(zoom * factor, 1, 100);
+  function setZoom(value) {
+    zoom = clamp(value, minZoom, maxZoom);
     radius = Math.min(width, height) * .455 * zoom;
     schedule(true);
   }
 
   function pinch() {
-    const [a, b] = pointers.values();
-    return { x: (a.x + b.x) / 2, y: (a.y + b.y) / 2, distance: Math.hypot(a.x - b.x, a.y - b.y) };
+    const pair = pointers.entries();
+    const [first, a] = pair.next().value;
+    const [second, b] = pair.next().value;
+    return { first, second, x: (a.x + b.x) / 2, y: (a.y + b.y) / 2,
+      distance: Math.max(minPinchDistance, Math.hypot(a.x - b.x, a.y - b.y)) };
+  }
+
+  function focus(id) {
+    [lon, lat] = quiz[id];
+    setZoom(minZoom);
   }
 
   function point(event) {
@@ -159,8 +169,11 @@ export function createGlobe(canvas, onTap) {
     const before = pointers.size > 1 ? pinch() : null;
     pointers.set(event.pointerId, p);
     if (before) {
+      if (event.pointerId !== before.first && event.pointerId !== before.second) return;
       const after = pinch();
-      if (before.distance >= 8 && after.distance >= 8) enlarge(after.distance / before.distance);
+      // Compare consecutive positions of the current pair. Pointer replacement
+      // cannot jump the zoom, and reversing at a limit takes effect immediately.
+      setZoom(zoom * after.distance / before.distance);
       rotate(after.x - before.x, after.y - before.y);
     } else if (gesture.moved) {
       rotate(p.x - old.x, p.y - old.y);
@@ -187,7 +200,7 @@ export function createGlobe(canvas, onTap) {
   });
   canvas.addEventListener('wheel', event => {
     event.preventDefault();
-    enlarge(Math.exp(-clamp(event.deltaY * (event.deltaMode ? 16 : 1), -160, 160) * .003));
+    setZoom(zoom * Math.exp(-clamp(event.deltaY * (event.deltaMode ? 16 : 1), -160, 160) * .003));
   }, { passive: false });
   canvas.addEventListener('keydown', event => {
     switch (event.key) {
@@ -195,8 +208,8 @@ export function createGlobe(canvas, onTap) {
       case 'ArrowRight': rotate(32, 0); break;
       case 'ArrowUp': rotate(0, -32); break;
       case 'ArrowDown': rotate(0, 32); break;
-      case '+': case '=': enlarge(1.4); break;
-      case '-': enlarge(1 / 1.4); break;
+      case '+': case '=': setZoom(zoom * 1.4); break;
+      case '-': setZoom(zoom / 1.4); break;
       case 'Enter': case ' ': onTap(pick(width / 2, height / 2)); break;
       default: return;
     }
@@ -211,10 +224,15 @@ export function createGlobe(canvas, onTap) {
       highlight = state;
       schedule();
     },
-    focus(id) {
-      [lon, lat] = quiz[id];
-      zoom = 1;
-      schedule(true);
+    focus,
+    resetView() {
+      const active = [...pointers.keys()];
+      pointers.clear();
+      gesture = tap = null;
+      for (const id of active) {
+        if (canvas.hasPointerCapture(id)) canvas.releasePointerCapture(id);
+      }
+      focus('JPN');
     },
   };
 }

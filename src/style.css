@@ -40,6 +40,7 @@ canvas:active { cursor: grabbing; }
 .stage-top { top: 17px; left: 18px; display: flex; align-items: center; gap: 8px; }
 .stage-bottom { bottom: 14px; left: 50%; transform: translateX(-50%); white-space: nowrap; border: 1px solid #527381; border-radius: 20px; padding: 6px 14px; background: #081b2ce8; }
 .stage-bottom span { color: var(--accent); }
+.reset-view { position: absolute; top: 12px; right: 12px; display: flex; align-items: center; justify-content: center; gap: 8px; padding: 6px 16px; color: var(--accent); background: #17373c; border-color: #60816f; }
 .signal { display: inline-block; width: 7px; height: 7px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 9px #def98470; }
 .panel { grid-area: 2 / 2; align-self: center; position: relative; min-width: 0; padding: 20px; border: 1px solid #426473; border-radius: 26px; background: linear-gradient(140deg, #163846, #0e2432 72%); box-shadow: 0 14px 34px #020a1044; }
 .card-top { display: flex; gap: 9px; align-items: center; padding-bottom: 13px; border-bottom: 1px solid #416372; color: var(--accent); font-size: 13px; font-weight: 800; letter-spacing: .09em; }

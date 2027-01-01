@@ -160,8 +160,4 @@ for (const button of buttons) {
 }
 $('replay').addEventListener('click', replay);
 next.addEventListener('click', () => drawQuestion(false));
-
-// Prevent Safari's native page pinch without interfering with Pointer Events.
-for (const name of ['gesturestart', 'gesturechange']) {
-  document.addEventListener(name, event => event.preventDefault(), { passive: false });
-}
+$('reset-view').addEventListener('click', () => globe.resetView());

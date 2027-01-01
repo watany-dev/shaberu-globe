@@ -167,20 +167,71 @@ test('drag does not select; zoom changes projected radius without page zoom', as
   expect(await events(page)).toEqual([]);
   const pixel = await canvas(page).evaluate(el => [0, Math.floor(el.height * .48)]);
   expect((await color(page, pixel))[3]).toBe(0);
+  const alpha = async () => (await color(page, pixel))[3];
+  const pinch = distance => [[cx - distance / 2, cy], [cx + distance / 2, cy]];
   if (touch) {
-    await send('touchStart', [[cx - 45, cy], [cx + 45, cy]]);
-    await send('touchMove', [[cx - 115, cy], [cx + 115, cy]]);
+    await send('touchStart', pinch(90));
+    await send('touchMove', pinch(230));
+    await expect.poll(alpha).toBe(255);
+    await send('touchMove', pinch(90));
+    await expect.poll(alpha).toBe(0);
+    await send('touchEnd');
+
+    // Cancel at high zoom, then start a fresh pinch and move below the
+    // minimum finger spacing. It must still shrink back to the base size.
+    await send('touchStart', pinch(16));
+    await send('touchMove', pinch(160));
+    await expect.poll(alpha).toBe(255);
+    await send('touchCancel');
+    await send('touchStart', pinch(160));
+    await send('touchMove', pinch(4));
+    await expect.poll(alpha).toBe(0);
+    await send('touchEnd');
+    await expect.poll(async () => (await color(page))[3]).toBe(255);
+
+    await send('touchStart', pinch(90));
+    await send('touchMove', pinch(230));
     await send('touchEnd');
   } else {
     await page.mouse.move(cx, cy);
     await page.mouse.wheel(0, -180);
+    await expect.poll(alpha).toBe(255);
+    await page.mouse.wheel(0, 180);
+    await expect.poll(alpha).toBe(0);
+    await page.mouse.wheel(0, -180);
   }
-  await expect.poll(async () => (await color(page, pixel))[3]).toBe(255);
+  await expect.poll(alpha).toBe(255);
+  if (touch) await screenshot(page, info.project.name, 'zoomed');
+  const reset = page.getByRole('button', { name: 'もどす' });
+  if (touch) {
+    const box = await reset.boundingBox();
+    await page.touchscreen.tap(box.x + box.width / 2, box.y + box.height / 2);
+  } else {
+    await reset.focus();
+    await page.keyboard.press('Enter');
+  }
+  await expect.poll(alpha).toBe(0);
+  await expect.poll(() => color(page)).toEqual(before);
+  if (touch) await screenshot(page, info.project.name, 'zoom-reset');
   expect(await events(page)).toEqual([]);
   expect(await page.evaluate(() => [scrollX, scrollY, visualViewport.scale])).toEqual([0, 0, 1]);
   for (const box of await page.locator('button:visible').evaluateAll(nodes => nodes.map(el => el.getBoundingClientRect().toJSON()))) {
     expect(Math.min(box.width, box.height)).toBeGreaterThanOrEqual(64);
   }
+});
+
+test('Safari gesture guard cancels native gestures, but not single-touch moves', async ({ page }) => {
+  await open(page);
+  const allowed = await canvas(page).evaluate(el => {
+    const dispatch = (type, touches) => {
+      const event = new Event(type, { bubbles: true, cancelable: true });
+      if (touches) Object.defineProperty(event, 'touches', { value: touches });
+      return el.dispatchEvent(event);
+    };
+    return ['gesturestart', 'gesturechange', 'gestureend'].map(type => dispatch(type))
+      .concat(dispatch('touchmove', [{}]), dispatch('touchmove', [{}, {}]));
+  });
+  expect(allowed).toEqual([false, false, false, true, false]);
 });
 
 test('a small country remains selectable when zoomed in', async ({ page }, info) => {
